@@ -1,5 +1,5 @@
 ## Available variables:
-* interval - define time between running again DDNS (dynamic DNS) _integer_ (e.g. 5)
+* interval - define time between running again DDNS (dynamic DNS) (_integer_ e.g. 5)
 * time_unit - define time unit of time between running again DDNS (dynamic DNS) (seconds/minutes/hours) _string_ (e.g. seconds)
 * api_token - API token of Cloudflare account (you have to create it at this [page](https://dash.cloudflare.com/profile/api-tokens), and choose "Edit zone DNS" template, then specify the domain, and create it, then copy it and paste to config.ini file) _string_
 * zone_identifier - copy it from bottom right corner of panel of domain you chose, while creating API key _string_
