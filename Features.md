@@ -1,0 +1,1 @@
+## [Config File](https://github.com/jedrzejme/DynamicDNSUsingCloudflare/wiki/Config-File)
