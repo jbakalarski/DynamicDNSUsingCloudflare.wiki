@@ -1,2 +1,2 @@
 ## Key Articles:
-### [Features Documentation 🗎](https://github.com/jedrzejme/DynamicDNSUsingCloudflare/wiki/Features)
+### [Config Instructions](https://github.com/jbakalarski/DynamicDNSUsingCloudflare/wiki/Config)
