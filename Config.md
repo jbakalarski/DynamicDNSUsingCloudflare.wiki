@@ -5,6 +5,7 @@ When running the Python script directly, create a `.env` file in the same direct
 
 **Available variables:**
 
+- `RECORD_TYPE` - type of DNS record, right now leave it as `A` (default: `A`)
 - `INTERVAL` – number of seconds between each run (default: `300`)
 - `API_TOKEN` – your Cloudflare [API token](https://dash.cloudflare.com/profile/api-tokens) (must have permission to edit DNS)
 - `ZONE_IDENTIFIER` – the ID of your domain's zone
